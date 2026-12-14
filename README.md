@@ -39,7 +39,6 @@ XionChat viene preconfigurado con dos faros públicos que funcionan como relays 
 | Faro | IP | Puertos | Protocolo |
 |:---|:---|:---|:---|
 | **Faro 1 (Argentina)** | `190.220.45.26` | `443` / `54321` | UDP / WSS (fallback) |
-| **Faro 2 (Oracle)** | `155.136.55.87` | `443` / `54321` | UDP / WSS (fallback) |
 
 **Lógica de conexión:**
 1. Intenta UDP primero (puerto 443).
